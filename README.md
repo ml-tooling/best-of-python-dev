@@ -1478,6 +1478,7 @@ This curated list contains 270 awesome open-source projects with a total of 1.1M
 <details><summary><b><a href="https://github.com/eliben/pyelftools">pyelftools</a></b> (🥇27 ·  ⭐ 2.3K) - Parsing ELF and DWARF in Python. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code></summary>
 
 - [GitHub](https://github.com/eliben/pyelftools) (👨‍💻 120 · 🔀 560 · 📦 13K):
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 	```
 	git clone https://github.com/eliben/pyelftools
