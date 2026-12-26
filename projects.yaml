@@ -1384,3 +1384,7 @@ projects:
     github_id: xxh/xxh
     category: shell
     pypi_id: xxh-xxh
+  - name: zero-egress-compliance-gate
+    github_id: Liebreich-Software/zero-egress-compliance-gate
+    category: security
+    description: Pure Python 3 stdlib, zero-egress GitHub Action and CLI for PR secret/security invariants, SARIF 2.1.0 output, and Ed25519-signed EU DORA/NIS2/AI Act audit receipts.
