@@ -1333,6 +1333,11 @@ projects:
     description: "Unittest is a test framework included in the Python standard library."
     resource: True
     category: testing
+  - name: agentest
+    github_id: srpadmanabhuni/agentest
+    category: testing
+    pypi_id: agentest-ai
+    labels: ["pytest"]
   - name: pytkdocs
     github_id: mkdocstrings/pytkdocs
     category: documentation
