@@ -1384,3 +1384,6 @@ projects:
     github_id: xxh/xxh
     category: shell
     pypi_id: xxh-xxh
+  - name: dcc-mcp-core
+    github_id: dcc-mcp/dcc-mcp-core
+    pypi_id: dcc-mcp-core
